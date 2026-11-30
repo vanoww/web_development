@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мои друзья</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="site-grid">
+        <header class="site-header">
+            <a class="site-logo" href="index.html" aria-label="Мой первый сайт, главная">
+                <img src="images/logo.jpg" alt="" width="612" height="612">
+            </a>
+            <nav class="site-nav" aria-label="Основное меню">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="friends.html" aria-current="page">Друзья</a></li>
+                    <li><a href="hobbies.html">Увлечения</a></li>
+                    <li><a href="group.html">Группа</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="site-main">
+            <div class="panel page-title"><h1>Мои друзья</h1></div>
+            <section class="panel" id="story">
+                <h2>Как мы познакомились</h2>
+                <div class="card-grid">
+                    <figure class="card image-card">
+                        <img src="images/friends.jpg" alt="Мои друзья на общей фотографии" width="1280" height="960">
+                    </figure>
+                    <article class="card">
+                        <h3>Дружба со школы</h3>
+                        <p>Мои лучшие друзья — Сергей, Олег и Ясик. Мы познакомились в первом классе и дружили все школьные годы.</p>
+                        <p>Сейчас мы учимся в разных вузах и продолжаем общаться.</p>
+                    </article>
+                </div>
+            </section>
+            <section class="panel" id="friends">
+                <h2>Список друзей</h2>
+                <div class="flex-cards">
+                    <article class="card">
+                        <h3>Ясик</h3>
+                        <p>Поступил в медицинский университет в Благовещенске. Увлекался разработкой сайтов и делал интернет-магазины.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Сергей</h3>
+                        <p>Учится в СКФУ на направлении «Информационная безопасность». Занимается волейболом.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Олег</h3>
+                        <p>Учится в СКФУ на направлении «Нефтегазовое дело». Играет вратарём за команду «Южный слон».</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar sidebar-left" aria-labelledby="left-title">
+            <h2 id="left-title">На странице</h2>
+            <ul>
+                <li><a href="#story">Как мы познакомились</a></li>
+                <li><a href="#friends">Список друзей</a></li>
+            </ul>
+        </aside>
+
+        <aside class="sidebar sidebar-right">
+            <h2>Связь</h2>
+            <a href="https://vk.ru/vanoxaww" target="_blank" rel="noopener noreferrer">Моя страница ВКонтакте</a>
+        </aside>
+
+        <footer class="site-footer"><p>© 2026 Мой первый сайт</p></footer>
+    </div>
+</body>
+</html>
