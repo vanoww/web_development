@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Обо мне</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="site-grid">
+        <header class="site-header">
+            <a class="site-logo" href="index.html" aria-label="Мой первый сайт, главная">
+                <img src="images/logo.jpg" alt="" width="612" height="612">
+            </a>
+            <nav class="site-nav" aria-label="Основное меню">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html" aria-current="page">Обо мне</a></li>
+                    <li><a href="friends.html">Друзья</a></li>
+                    <li><a href="hobbies.html">Увлечения</a></li>
+                    <li><a href="group.html">Группа</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="site-main">
+            <div class="panel page-title"><h1>Обо мне</h1></div>
+            <section class="panel" id="bio">
+                <h2>Биография</h2>
+                <div class="profile-grid">
+                    <img src="images/my_photo.jpg" alt="Моя фотография" width="853" height="1280">
+                    <div>
+                        <p>Меня зовут Дерябин Иван. Я учусь на первом курсе <strong>СКФУ</strong> на направлении «Программная инженерия».</p>
+                        <p>Родился и вырос в селе <strong>Старомарьевка</strong>. Закончил МКОУ СОШ № 7 с золотой медалью.</p>
+                        <p>С восьмого класса увлекаюсь программированием и хочу связать с ним свою профессию.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="panel" id="skills">
+                <h2>Навыки</h2>
+                <div class="card-grid">
+                    <article class="card"><h3>Вёрстка</h3><p>HTML и CSS</p></article>
+                    <article class="card"><h3>Программирование</h3><p>Python и C++</p></article>
+                    <article class="card"><h3>Инструменты</h3><p>Git, GitHub, Visual Studio и VS Code</p></article>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar sidebar-left" aria-labelledby="left-title">
+            <h2 id="left-title">На странице</h2>
+            <ul>
+                <li><a href="#bio">Биография</a></li>
+                <li><a href="#skills">Навыки</a></li>
+            </ul>
+        </aside>
+
+        <aside class="sidebar sidebar-right">
+            <h2>Мой GitHub</h2>
+            <a href="https://github.com/vanoww" target="_blank" rel="noopener noreferrer">Профиль vanoww</a>
+        </aside>
+
+        <footer class="site-footer"><p>© 2026 Мой первый сайт</p></footer>
+    </div>
+</body>
+</html>
